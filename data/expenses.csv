@@ -1,0 +1,13 @@
+date,merchant,amount,category,payment_method,notes
+2024-10-01,Whole Foods,67.43,Groceries,Credit Card,Weekly shopping
+2024-10-03,Shell Gas Station,45.00,Transportation,Debit Card,
+2024-10-05,Chipotle,12.50,Dining,Credit Card,Lunch
+2024-10-08,Amazon,134.99,Shopping,Credit Card,Electronics
+2024-10-10,Starbucks,5.75,Dining,Credit Card,Coffee
+2024-10-12,Trader Joes,52.30,Groceries,Debit Card,
+2024-10-15,Uber,23.50,Transportation,Credit Card,Airport ride
+2024-10-18,Target,89.25,Shopping,Debit Card,Household items
+2024-10-20,Olive Garden,48.60,Dining,Credit Card,Dinner
+2024-10-25,Costco,156.80,Groceries,Credit Card,Bulk shopping
+2024-10-28,Shell Gas Station,42.00,Transportation,Debit Card,
+2024-11-01,Starbucks,6.25,Dining,Credit Card,Coffee

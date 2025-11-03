@@ -1,0 +1,21 @@
+{
+  "mcp_server": {
+    "name": "expense-tracker",
+    "version": "1.0.0",
+    "csv_path": "data/expenses.csv"
+  },
+  "ollama": {
+    "model": "tinyllama",
+    "temperature": 0.7
+  },
+  "tools": {
+    "get_expenses": {
+      "enabled": true,
+      "readOnly": true
+    },
+    "calculate_totals": {
+      "enabled": true,
+      "readOnly": true
+    }
+  }
+}
